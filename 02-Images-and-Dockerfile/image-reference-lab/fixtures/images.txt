@@ -1,0 +1,5 @@
+nginx
+nginx:latest
+nginx:1.27
+localhost:5000/app:1.0
+example.io/team/api@sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
