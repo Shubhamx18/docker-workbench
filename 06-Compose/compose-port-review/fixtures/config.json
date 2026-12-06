@@ -1,0 +1,1 @@
+{"services":{"frontend":{"ports":[{"target":80,"published":"8080","protocol":"tcp","host_ip":"127.0.0.1"}]},"api":{"ports":[{"target":3000,"published":"8080","protocol":"tcp","host_ip":"0.0.0.0"}]},"db":{"image":"postgres:16"}}}
